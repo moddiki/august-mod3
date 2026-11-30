@@ -25,9 +25,7 @@ jobs:
           distribution: 'temurin'
 
       - name: Build Fabric Mod JAR
-        run: |
-          gradle wrapper --gradle-version 8.11.2
-          ./gradlew build --no-daemon
+        run: gradle build --no-daemon
 
       - name: Upload Ready JAR Mod
         uses: actions/upload-artifact@v4
